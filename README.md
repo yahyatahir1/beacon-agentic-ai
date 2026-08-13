@@ -1,3 +1,14 @@
+## Prerequisites
+
+Before running the application, ensure you have:
+
+- Python 3.12+
+- pip
+- The four FY2026 source Excel workbooks in data/raw/
+- An OpenAI API key with available API credit
+
+--- 
+
 # Beacon Capital Analytics
 
 A Streamlit-based investment analytics application for Beacon Capital's FY2026 quarterly portfolio data.
